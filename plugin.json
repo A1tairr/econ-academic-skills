@@ -1,0 +1,13 @@
+{
+  "name": "econ-academic-skills",
+  "displayName": "Economics Academic Writing & Convergent Review Suite",
+  "version": "1.0.0",
+  "description": "经济学与金融学通用中文学术写作规范（cn-econ-academic-writer）及从初稿到发表的全周期收敛式审稿系统（econ-paper-review）。",
+  "author": "A1tairr",
+  "repository": "https://github.com/A1tairr/econ-academic-skills",
+  "suggestedPrompts": [
+    "按《经济研究》标准全面审阅当前论文与代码，在 review/ 下生成审稿报告与问题跟踪表",
+    "上次列出的 P0/P1 必改项我已改完，请复核是否可以停止修改并投稿",
+    "按中文经济学权威期刊学术写作规范润色当前章节，消除免责废话与 AI 痕迹"
+  ]
+}
